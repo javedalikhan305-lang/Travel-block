@@ -1,0 +1,446 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100%;
+    width: 100%;
+}
+section{
+    height:1400px;
+    width: 82%;
+    margin: 5% 0 0 9%;
+    background-color: #F9D6AE;
+    border-radius: 10px;
+}
+.perent{
+    height:78%;
+    width: 97%;
+    margin-left: 12px;
+    border-bottom: 2px solid black;
+    border-left: 2px solid black;
+    border-right:2px solid black ;
+    
+}
+nav{
+    height: 8%;
+    width: 100%;
+   border-bottom: 2px solid black;
+}
+.head{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+
+}
+.head li{
+    width: 90px;
+    height: 30px;
+    font-size: 20px;
+    border-radius: 15px;
+    padding: 8px 3px 0px 3px;
+    text-align: center;
+    background-color: #F8C05A;
+}
+.logo{
+    height: 50px;
+    width: 120px;
+    margin: -12px 0 0 -0px;
+}
+
+.btn button{
+    height: 40px;
+    width: 130px;
+    border-radius: 20px;
+    color: rgb(89, 87, 87);
+    font-size: 18px;
+    background-color: #FC820D;
+    position: relative;
+    left: -40px;
+    top: -10px;
+    box-shadow: 1px 1px 4px 4px black;
+    
+}
+.content{
+    height: 45%;
+    width: 100%;
+    border-bottom: 2px solid black;
+    display: flex;
+    gap: 70px;
+    margin-top: 15%;
+    /* align-items: center; */
+
+}
+
+.cont-1{
+    margin-top: -50px;
+    margin-left: 40px;
+}
+.pera-1{
+    width: 100px;
+    font-size: 22px;
+    font-weight: bolder;
+}
+.pera-2{
+    width: 100px;
+    color: #dc9a20;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 15px;
+    /* margin-top: 5px; */
+}
+.pera-3{
+    width: 110px;
+    font-weight: 600;
+    font-size: 20px;
+    /* margin-top: 10px; */
+}
+.pera-4{
+    width: 350px;
+    margin-top: 10px;
+    margin-left: -10px;
+    font-size: 15px;
+
+}
+.person{
+    margin-top: -40px;
+}
+.content button{
+    height: 35px;
+    width: 120px;
+    margin: 25px 0 0 40px;
+    background-color: #FC820D;
+    box-shadow: 1px 1px 4px 4px black;
+    border-radius: 20px;
+    font-size: 17px;
+    color: rgb(63, 63, 63);
+
+}
+.arrow{
+    position: relative;
+    top: 110px;
+    left: -30px;
+}
+.card{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: -10%;
+}
+.card-1{
+    height: 300px;
+    width: 200px;
+    background-color:#ff6c03;
+    padding-left: 10px;
+}
+.card-1 p{
+    font-size: 13px;
+    color: rgb(51, 51, 51);
+    margin-top: 10px;
+}
+.card-1 img{
+    height: 60px;
+    width: 80px;
+    margin: 10px 0 0 20px;
+}
+.card-1 i{
+    font-size: 40px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.card-2{
+    height: 270px;
+    width: 200px;
+    background-color:#fbb607;
+    padding-left: 10px;
+}
+.card-2 p{
+    font-size: 13px;
+    color: rgb(51, 51, 51);
+    margin-top: 10px;
+}
+.card-2 img{
+    height: 60px;
+    width: 80px;
+    margin: 10px 0 0 20px;
+}
+.card-2 i{
+    font-size: 40px;
+    margin-left: 100px;
+    margin-top: 40px;
+}
+.card-3{
+    height: 300px;
+    width: 200px;
+    background-color:#ff6c03;
+    padding-left: 10px;
+}
+.card-3 p{
+    font-size: 13px;
+    color: rgb(51, 51, 51);
+    margin-top: 10px;
+}
+.card-3 img{
+    height: 60px;
+    width: 80px;
+    margin: 10px 0 0 20px;
+}
+.card-3 i{
+    font-size: 40px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.card-4{
+    height: 270px;
+    width: 200px;
+    background-color:#fbb607;
+    padding-left: 10px;
+}
+.card-4 p{
+    font-size: 13px;
+    color: rgb(51, 51, 51);
+    margin-top: 10px;
+}
+.card-4 img{
+    height: 60px;
+    width: 80px;
+    margin: 10px 0 0 20px;
+}
+.card-4 i{
+    font-size: 40px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.out{
+    width: 200px;
+    height:auto;
+    margin-left: 43%;
+    margin-top: 70px;
+}
+.e1{
+    color: #fbb607;
+    font-size: 22px;
+    font-weight: bolder;
+}
+.e2{
+      color: black;
+    font-size: 22px;
+    font-weight: bolder;
+}
+.out button{
+    height: 35px;
+    width: 140px;
+    margin-left: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+    background-color: #FC820D;
+    box-shadow: 1px 1px 4px 4px black;
+}
+.hero{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.hero-1{
+    width: 400px;
+    height: auto;
+    margin-left: 20px;
+
+}
+.hero-1 img{
+    height: 100px;
+    width: 140px;
+}
+.hero-1 p{
+    font-weight: 600;
+    color: rgb(74, 73, 73);
+}
+.hero-2{
+    height: auto;
+    width: 300px;
+    text-align: center;
+    list-style: none;
+    margin-top: 100px;
+}
+.hero-2 li{  
+    background-color: #F8C05A;
+    height: 15px;
+    width: 100px;
+    padding: 7px 0 9px 0;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 18px;
+    margin-left: 130px;
+}
+.li-2{
+    margin-top: 10px;
+}
+.li-3{
+    margin-top: 10px;
+}
+.li-4{
+    margin-top: 10px;
+}
+.hero-3{
+    width: 350px;
+    margin-top: 90px;
+}
+.hero-3 input{
+    height: 34px;
+    width: 300px;
+    padding-left: 20px;
+    font-size: 18px;
+     box-shadow: 4px 4px 4px 4px black;
+     margin-top: 20px;
+     border-radius: 5px;
+}
+.hero button{
+    height: 35px;
+    width: 150px;
+    border-radius: 30px;
+      box-shadow: 4px 4px 4px 4px black;
+      font-size: 17px;
+      background-color: #FC820D;
+      margin-top: 30px;
+}
+@media (max-width: 415px){
+
+    section{
+        width: 100%;
+        margin: 20px auto;
+        height: auto;
+    }
+
+    nav{
+        height: auto;
+    }
+
+    .head{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .head li{
+        width: 70%;
+        font-size: 16px;
+        height: auto;
+        padding: 6px 0;
+    }
+
+    .logo{
+        width: 90px;
+        height: auto;
+        margin: 0;
+    }
+
+    .btn button{
+        left: 0;
+        top: 0;
+        width: 120px;
+        height: 35px;
+        font-size: 16px;
+        box-shadow: none;
+    }
+
+    .content{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 40px;
+        gap: 20px;
+        height: auto;
+    }
+
+    .cont-1{
+        margin: 0;
+    }
+
+    .pera-1, .pera-2, .pera-3{
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .pera-4{
+        width: 95%;
+        font-size: 14px;
+        margin: 0 auto;
+    }
+    .person{
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .content button{
+        margin: 10px auto;
+        box-shadow: none;
+    }
+
+    .arrow{
+        display: none;
+    }
+
+    .card{
+        flex-direction: column;
+        margin-top: 20px;
+        height: auto;
+    }
+
+    .card-1, .card-2, .card-3, .card-4{
+        width: 85%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .card-1 img,.card-2 img,.card-3 img,.card-4 img{
+        margin: 0;
+    }
+
+    .out{
+        margin: 40px auto;
+        text-align: center;
+    }
+
+    .hero{
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .hero-1{
+        margin: 0;
+    }
+
+    .hero-2{
+        margin: 10px auto;
+    }
+
+    .hero-2 li{
+        margin: 8px auto;
+        width: 140px;
+    }
+
+    .hero-3{
+        margin: 0 auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-3 input{
+        width: 90%;
+        margin: 10px auto;
+        box-shadow: none;
+    }
+
+    .hero button{
+        margin: 20px auto;
+        box-shadow: none;
+    }
+}
+
